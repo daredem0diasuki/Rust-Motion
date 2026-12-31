@@ -1,0 +1,23 @@
+#pragma once
+#include <Geode/Geode.hpp>
+#include <Geode/modify/PlayLayer.hpp>
+#include <Geode/modify/GJBaseGameLayer.hpp>
+#include <Geode/modify/CCSpriteBatchNode.hpp>
+#include <Geode/binding/GJSpriteColor.hpp>
+#include <Geode/binding/ColorActionSprite.hpp>
+#include <Geode/binding/ColorAction.hpp>
+#include <Geode/cocos/kazmath/include/kazmath/GL/matrix.h>
+#include <Windows.h>
+#include <memory>
+#include <bit>
+#include <array>
+#include <vector>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <algorithm>
+#include <fstream>
+#include <chrono>
+#include <filesystem>
+#include <cmath>
+using namespace geode::prelude;

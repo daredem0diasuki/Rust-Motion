@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "local.rust-motion",
+    "name": "Rust Motion",
+    "version": "v0.14.4-beta",
+    "developer": "GD Training Project",
+    "description": "Rust Motion with automatic menu frame pacing in both Classic and Beta. Re-enter the level to switch versions.",
+    "settings": {
+        "beta": {
+            "name": "Beta",
+            "type": "bool",
+            "default": false,
+            "description": "On for Beta, off for Classic. Re-enter the level after switching. Keep Bismuth disabled."
+        }
+    }
+}

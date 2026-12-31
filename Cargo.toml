@@ -1,0 +1,15 @@
+[package]
+name = "gd_motion"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+cadence-core = { path = "../runs/skill-build/cadence/crates/cadence-core" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
